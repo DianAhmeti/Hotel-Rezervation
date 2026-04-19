@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="sq">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Prezantimi i Dhomave</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    * {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Arial', sans-serif;
+  background-color: #f4f4f4;
+  color: #333;
+}
+
+header {
+  background-color: #003366;
+  padding: 20px;
+  text-align: center;
+}
+
+header .logo img {
+  width: 150px; /* Përshtatni madhësinë e logos */
+}
+
+.container {
+  display: flex;
+  justify-content: space-around;
+  flex-wrap: wrap;
+  gap: 30px;
+  padding: 20px;
+}
+
+.room {
+  background-color: #fff;
+  border-radius: 10px;
+  width: 350px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+  text-align: center;
+  padding: 20px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  border: 2px solid #f9a405;
+  margin-bottom: 30px;
+}
+
+.room:hover {
+  transform: scale(1.05);
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.15);
+}
+
+.room h2 {
+  color: #003366;
+  margin-top: 15px;
+  font-size: 24px;
+  font-weight: bold;
+}
+
+.room p.description {
+  color: #666;
+  font-size: 16px;
+  margin-top: 10px;
+}
+
+.room p.type {
+  font-size: 14px;
+  color: #003366;
+  margin-top: 5px;
+  font-weight: bold;
+}
+
+.room .price {
+  font-size: 18px;
+  color: #003366;
+  margin-top: 15px;
+  font-weight: bold;
+}
+
+.room .reserve-btn {
+  background-color: #f9a405;
+  border: none;
+  padding: 10px 20px;
+  color: white;
+  font-size: 16px;
+  border-radius: 5px;
+  cursor: pointer;
+  margin-top: 20px;
+  transition: background-color 0.3s ease;
+}
+
+.room .reserve-btn:hover {
+  background-color: #e89b04;
+}
+
+.image-container {
+  position: relative;
+  width: 100%;
+  height: 250px;
+}
+
+.image-container img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.features {
+  position: absolute;
+  bottom: 10px;
+  left: 10px;
+  background-color: rgba(0, 0, 0, 0.6);
+  color: white;
+  padding: 5px 10px;
+  border-radius: 5px;
+  font-size: 14px;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.feature-icon {
+  font-size: 18px;
+}
+
+.features p {
+  margin: 0;
+}
+
+  </style>
+</head>
+<body>
+  <header>
+    <div class="logo">
+      <img src="logo.png" alt="Logo" />
+    </div>
+  </header>
+
+  <div class="container">
+    <div class="room">
+      <h2>Bedroom - VIP</h2>
+      <div class="image-container">
+        <img src="bedroom.jpg" alt="Bedroom">
+        <div class="features">
+          <span class="feature-icon">🌐</span>
+          <p>Fast Wi-Fi</p>
+        </div>
+        <div class="features">
+          <span class="feature-icon">🛏️</span>
+          <p>King-size bed</p>
+        </div>
+      </div>
+      <p class="type">Type: <strong>Single</strong></p>
+      <p class="price">Price: <strong>€50</strong>/night</p>
+      <p class="description">A cozy and modern room, perfect for individuals seeking a VIP experience.</p>
+      <button class="reserve-btn">Book Now</button>
+    </div>
+
+    <div class="room">
+      <h2>Lounge - VIP</h2>
+      <div class="image-container">
+        <img src="livingroom.jpg" alt="Living Room">
+        <div class="features">
+          <span class="feature-icon">🌐</span>
+          <p>Fast Wi-Fi</p>
+        </div>
+        <div class="features">
+          <span class="feature-icon">📺</span>
+          <p>Large TV</p>
+        </div>
+      </div>
+      <p class="type">Type: <strong>Double</strong></p>
+      <p class="price">Price: <strong>€40</strong>/night</p>
+      <p class="description">A spacious and comfortable lounge for two people, with stunning views through large windows.</p>
+      <button class="reserve-btn">Book Now</button>
+    </div>
+
+    <div class="room">
+      <h2>Kitchen</h2>
+      <div class="image-container">
+        <img src="kitchen.jpg" alt="Kitchen">
+        <div class="features">
+          <span class="feature-icon">🌐</span>
+          <p>Fast Wi-Fi</p>
+        </div>
+        <div class="features">
+          <span class="feature-icon">🍽️</span>
+          <p>Modern cooking appliances</p>
+        </div>
+      </div>
+      <p class="type">Type: <strong>Suite</strong></p>
+      <p class="price">Price: <strong>€60</strong>/night</p>
+      <p class="description">A modern kitchen with spacious areas and advanced appliances, ideal for groups or families.</p>
+      <button class="reserve-btn">Book Now</button>
+    </div>
+  </div>
+
+</body>
+</html>
+

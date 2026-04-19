@@ -1,0 +1,222 @@
+*{
+    padding: 0px;
+  margin: 0px;
+  font-family: "IBM Plex Mono", serif;
+  font-weight: 1000;
+  font-style: normal;
+  box-sizing: border-box;
+  
+  }
+
+  .divhead{
+    width: 300px;
+    height: 100%;
+    position: fixed;
+    top: 0px;
+    background-color: #003366;
+    }
+
+.Logo {
+    width: 300px;
+    height: 300px;
+}
+
+
+
+a {
+    text-decoration: none;
+}
+
+
+
+    .Logo2{
+        width: 500px;
+        height: 500px;
+        margin-top: -100px;
+        margin-left: 400px;
+        
+        }
+
+    .DivText {
+        margin-left: 70px;
+        max-width: 1100px;
+        background-color: white;
+        font-size: 60px;
+        border-radius: 10px;
+        margin-top: -50px;
+        height: auto;
+    }
+
+    .li1,.li2,.li3,.li4{
+        text-decoration: none;
+        list-style-type: none;
+        color: white;
+        font-size: 20px;
+        font-weight: 1000;
+        text-align: left;
+        background-color: #f9a405;
+        border-radius: 20px;
+        width: 200px;
+        height: 40px;
+        margin:20px  auto;
+        padding-left: 10px;
+      
+        cursor: pointer;
+        padding-top: 7px;
+        padding-bottom: 6px;
+        animation-name: List;
+        animation-duration: 0.5s;
+        animation-iteration-count: 1;
+        box-shadow: 0px 1px solid white 5px #f2ba54
+      
+        
+        
+        
+        }
+      
+      .li1:hover, .li2:hover, .li3:hover, .li4:hover {
+        background-color: #fbb532;
+        transition-duration: 0.3s;
+      }
+
+
+    .texthome {
+        padding: 15px;
+        width: 100%;
+        height: auto;
+        font-size: 25px;
+        margin-top: 10px;
+    }
+    .li1{
+        outline: 1px solid white;
+        outline-offset: 3px;
+        }
+
+
+    svg,.svgextra{
+        width: 20px;
+        margin-left: 10px;
+        margin-right: 10px;
+        
+        
+        }
+
+
+
+
+    .Logo{
+        width: 300px;
+        height: 300px;
+        }
+
+
+    svg{
+        width: 20px;
+    }
+
+
+
+
+
+    .li1:hover, .li2:hover, .li3:hover, .li4:hover {
+        background-color: #fbb532;
+        transition-duration: 0.3s;
+    }
+
+    .b1,.b2 {
+        width: 200px;
+        font-size: 15px;
+        height: 45px;
+        border-radius: 5px;
+        background-color: #f9a405;
+        border: none;
+        cursor: pointer;
+        margin-top: 20px;
+        color: white;
+        box-shadow: 0px 0px 5px rgb(149, 148, 148);
+        transition: width ease 0.5s;
+        
+
+
+    }
+    .b2{
+        width: 200px;
+        font-size: 15px;
+        height: 45px;
+        border-radius: 5px;
+        color: #f9a405;
+        background-color: white;
+        border: 2px solid #f9a405;
+        cursor: pointer;
+        margin-top: 20px;
+        transition: width ease 0.5s;
+
+
+    }
+    .b1:hover,.b2:hover{
+        width: 250px;
+        
+    }
+
+    .menu{
+        background-color: #003366;
+        width: 50px;
+        height: 50px;
+        border: none;
+        border-radius: 5px;
+        margin-left: -5px;
+        cursor: pointer;
+        display: inline;  
+      
+      }
+
+
+
+
+@keyframes slideIn {
+    0% {
+        transform: translateY(-100px);
+        opacity: 0;
+    }
+
+    100% {
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
+
+.video-background {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover; 
+    z-index: -1;
+    
+    }
+
+    #background-video {
+        object-fit: cover; 
+        width: 100%;
+        height: 100%;
+        }
+
+#divbody {
+    max-width: 100%;
+    height: auto;
+    margin-left: 300px;
+}
+@media (max-width:400px) {
+    
+
+    .Logo2{
+        margin-left: -600px;
+        max-width: 550px;
+    }
+    .DivText{
+        margin-left: 10px;
+        font-size: 20px;
+        background-color: rebeccapurple;
+    }
+}

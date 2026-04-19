@@ -1,0 +1,13 @@
+{
+	"folders": [
+		{
+			"path": "."
+		},
+		{
+			"path": "../../../Users/Dion/Desktop/HotelRezervation"
+		}
+	],
+	"settings": {
+		"liveServer.settings.multiRootWorkspaceName": "HotelRezervation"
+	}
+}
